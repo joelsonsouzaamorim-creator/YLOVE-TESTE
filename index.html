@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu iLovePDF Privado</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Gerenciador de PDF Personalizado</h1>
+    <p>Processamento local, seguro e sem limites de arquivos</p>
+</header>
+
+<div class="container">
+    <div id="main-menu" class="grid-tools">
+        <div class="tool-card" id="btn-show-merge">
+            <div class="icon">📑</div>
+            <h3>Juntar PDF</h3>
+            <p>Mescle dezenas de arquivos na ordem que desejar.</p>
+        </div>
+
+        <div class="tool-card" id="btn-show-compress">
+            <div class="icon">📉</div>
+            <h3>Compactar PDF</h3>
+            <p>Reduza o peso para portais de governo e e-mail.</p>
+        </div>
+    </div>
+
+    <div id="tool-area" class="card" style="display: none;">
+        <button class="btn-back" id="btn-back">← Voltar ao Menu</button>
+        <h2 id="tool-title">Ferramenta</h2>
+        
+        <div class="drop-zone">
+            <input type="file" id="fileInput" accept="application/pdf">
+            <p id="drop-text">Clique aqui para selecionar os arquivos</p>
+            <div id="fileList" class="file-list"></div>
+        </div>
+
+        <div id="compression-options" class="options-box" style="display: none;">
+            <p>Nível de compactação:</p>
+            <label><input type="radio" name="compLevel" value="normal" checked> Normal</label>
+            <label><input type="radio" name="compLevel" value="extreme"> Extrema</label>
+        </div>
+
+        <button id="actionBtn" class="btn-main">Iniciar Processamento</button>
+        <div id="status"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
